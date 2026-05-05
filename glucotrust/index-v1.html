@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlucoTrust – Was passiert, wenn Sie das vor dem Schlafengehen tun?</title>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue:        #4589C8;
+      --blue-dark:   #104569;
+      --navy:        #0c3449;
+      --bg-cool:     #f6fbff;
+      --bg-warm:     #faf3e0;
+      --bg-cream:    #fff8ee;
+      --bg-mint:     #f8fffd;
+      --white:       #ffffff;
+      --text-body:   #0c3449;
+      --text-muted:  #4a6b80;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--text-body);
+      background: var(--bg-cool);
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── HEADER ── */
+    .site-header {
+      background: var(--white);
+      text-align: center;
+      padding: 18px 24px;
+      border-bottom: 1px solid #ddeaf5;
+    }
+    .site-header .brand {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      color: var(--blue-dark);
+      text-transform: uppercase;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(160deg, var(--bg-cool) 0%, #e8f4ff 60%, var(--bg-warm) 100%);
+      padding: 70px 24px 60px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 320px; height: 320px;
+      background: radial-gradient(circle, rgba(69,137,200,0.10) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; left: -60px;
+      width: 240px; height: 240px;
+      background: radial-gradient(circle, rgba(69,137,200,0.07) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.20em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 20px;
+      opacity: 0;
+      animation: fadeUp 0.6s ease forwards 0.1s;
+    }
+
+    .hero h1 {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: clamp(28px, 5vw, 46px);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--navy);
+      max-width: 720px;
+      margin: 0 auto 18px;
+      opacity: 0;
+      animation: fadeUp 0.6s ease forwards 0.2s;
+    }
+    .hero h1 em {
+      color: var(--blue);
+      font-style: normal;
+    }
+
+    .hero-sub {
+      font-size: clamp(16px, 2.5vw, 19px);
+      color: var(--text-muted);
+      font-weight: 400;
+      max-width: 560px;
+      margin: 0 auto 36px;
+      opacity: 0;
+      animation: fadeUp 0.6s ease forwards 0.35s;
+    }
+
+    .hero-cta-wrap {
+      opacity: 0;
+      animation: fadeUp 0.6s ease forwards 0.5s;
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--white);
+      border-top: 1px solid #ddeaf5;
+      border-bottom: 1px solid #ddeaf5;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 24px 40px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--blue-dark);
+      font-family: 'Josefin Sans', sans-serif;
+      letter-spacing: 0.04em;
+    }
+    .trust-item svg { flex-shrink: 0; }
+
+    /* ── SECTIONS ── */
+    .section {
+      padding: 64px 24px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 14px;
+    }
+
+    .section h2 {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: clamp(22px, 3.5vw, 32px);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+    .section h2 em {
+      color: var(--blue);
+      font-style: normal;
+    }
+
+    .section p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+    .section p:last-child { margin-bottom: 0; }
+
+    /* ── DIVIDER ── */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #c8dff0, transparent);
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* ── WARM BG SECTION ── */
+    .bg-warm-section {
+      background: linear-gradient(180deg, var(--bg-warm) 0%, var(--bg-cream) 100%);
+      padding: 64px 24px;
+    }
+
+    /* ── RITUAL STEPS ── */
+    .ritual-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 32px;
+    }
+    .ritual-step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      background: var(--white);
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: 0 2px 12px rgba(16,69,105,0.06);
+      border: 1px solid #e4f0fa;
+    }
+    .step-num {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--blue);
+      line-height: 1;
+      min-width: 36px;
+      padding-top: 2px;
+    }
+    .step-body strong {
+      display: block;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+      letter-spacing: 0.02em;
+    }
+    .step-body span {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ── BENEFITS ── */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 32px;
+    }
+    @media (max-width: 480px) {
+      .benefits-grid { grid-template-columns: 1fr; }
+    }
+    .benefit-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 22px 20px;
+      border: 1px solid #e4f0fa;
+      box-shadow: 0 2px 10px rgba(16,69,105,0.05);
+    }
+    .benefit-icon {
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg, #e8f4ff, #d0e8f8);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 12px;
+    }
+    .benefit-card strong {
+      display: block;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+      letter-spacing: 0.02em;
+    }
+    .benefit-card span {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* ── INGREDIENTS ── */
+    .ingredients-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .ingredient-row {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 18px 20px;
+      background: var(--white);
+      border-radius: 12px;
+      border-left: 3px solid var(--blue);
+      box-shadow: 0 1px 8px rgba(16,69,105,0.05);
+    }
+    .ingredient-row strong {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      display: block;
+      margin-bottom: 3px;
+    }
+    .ingredient-row span {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .ingredient-dot {
+      width: 10px; height: 10px;
+      background: var(--blue);
+      border-radius: 50%;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+
+    /* ── TESTIMONIAL ── */
+    .testimonial-block {
+      background: linear-gradient(135deg, var(--blue-dark), var(--navy));
+      border-radius: 20px;
+      padding: 40px 36px;
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto;
+      max-width: 640px;
+    }
+    .testimonial-block::before {
+      content: '\201C';
+      position: absolute;
+      top: -10px; left: 20px;
+      font-family: Georgia, serif;
+      font-size: 120px;
+      color: rgba(69,137,200,0.25);
+      line-height: 1;
+      pointer-events: none;
+    }
+    .testimonial-block p {
+      font-size: clamp(16px, 2.5vw, 19px);
+      color: rgba(255,255,255,0.92);
+      font-weight: 300;
+      line-height: 1.65;
+      font-style: italic;
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .author-avatar {
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue), #6ba8d8);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: white;
+      flex-shrink: 0;
+    }
+    .author-info strong {
+      display: block;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: white;
+      letter-spacing: 0.04em;
+    }
+    .author-info span {
+      font-size: 12px;
+      color: rgba(255,255,255,0.6);
+    }
+    .stars {
+      color: #f5c842;
+      font-size: 15px;
+      letter-spacing: 2px;
+      margin-bottom: 4px;
+    }
+
+    /* ── FAQ ── */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .faq-item {
+      background: var(--white);
+      border-radius: 12px;
+      border: 1px solid #e4f0fa;
+      overflow: hidden;
+      box-shadow: 0 1px 6px rgba(16,69,105,0.04);
+    }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 22px;
+      text-align: left;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      letter-spacing: 0.02em;
+    }
+    .faq-q:hover { color: var(--blue); }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: var(--bg-cool);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+      color: var(--blue);
+      transition: transform 0.25s;
+      font-weight: 300;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+      padding: 0 22px;
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+    .faq-item.open .faq-a {
+      max-height: 300px;
+      padding: 0 22px 20px;
+    }
+
+    /* ── CTA BUTTON ── */
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #4589C8, #2d6faa);
+      color: white;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 18px 42px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(69,137,200,0.38);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+    }
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 32px rgba(69,137,200,0.48);
+    }
+    .cta-btn:active { transform: translateY(0); }
+
+    .cta-note {
+      display: block;
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    /* ── CTA SECTION ── */
+    .cta-section {
+      background: linear-gradient(160deg, var(--bg-cool), #e0f0ff);
+      padding: 70px 24px;
+      text-align: center;
+    }
+    .cta-section h2 {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: clamp(22px, 3.5vw, 34px);
+      font-weight: 700;
+      color: var(--navy);
+      max-width: 560px;
+      margin: 0 auto 16px;
+      line-height: 1.25;
+    }
+    .cta-section h2 em { color: var(--blue); font-style: normal; }
+    .cta-section p {
+      color: var(--text-muted);
+      max-width: 440px;
+      margin: 0 auto 32px;
+      font-size: 15px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.55);
+      padding: 36px 24px;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.7;
+    }
+    footer a { color: rgba(255,255,255,0.65); text-decoration: underline; }
+    footer strong { color: rgba(255,255,255,0.8); }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 600px) {
+      .hero { padding: 50px 20px 48px; }
+      .section { padding: 48px 20px; }
+      .bg-warm-section { padding: 48px 20px; }
+      .testimonial-block { padding: 30px 24px; }
+      .benefits-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="brand">GlucoTrust</div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-eyebrow">Blutzucker · Schlaf · Wohlbefinden</p>
+    <h1>Was passiert, wenn Sie <em>das</em> 30 Sekunden vor dem Schlafengehen tun?</h1>
+    <p class="hero-sub">Tausende Deutsche zwischen 45 und 70 Jahren haben dieses einfache Abendritual entdeckt — und berichten von einem ruhigeren Blutzucker, tieferem Schlaf und weniger Heißhunger.</p>
+    <div class="hero-cta-wrap">
+      <a href="https://cb2e46y7k14gv0xexovoweqc8j.hop.clickbank.net" class="cta-btn">Jetzt entdecken</a>
+      <span class="cta-note">Natürliche Formel · Keine Diät erforderlich</span>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4589C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      100% natürliche Inhaltsstoffe
+    </div>
+    <div class="trust-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4589C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      30 Sekunden täglich
+    </div>
+    <div class="trust-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4589C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      EU-Versand · Schnelle Lieferung
+    </div>
+    <div class="trust-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4589C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      60-Tage-Geld-zurück-Garantie
+    </div>
+  </div>
+
+  <!-- WHAT IS IT -->
+  <div style="background: var(--bg-cool);">
+    <div class="section reveal">
+      <p class="section-label">Das Geheimnis</p>
+      <h2>Ihr Körper arbeitet nachts — <em>helfen Sie ihm dabei</em></h2>
+      <p>Während Sie schlafen, reguliert Ihr Körper den Blutzucker, repariert Gewebe und steuert den Stoffwechsel. Doch bei vielen Menschen ab 45 läuft dieser Prozess nicht mehr so reibungslos wie früher.</p>
+      <p>GlucoTrust wurde entwickelt, um genau diesen nächtlichen Prozess zu unterstützen — mit einer einzigen Kapsel, die Sie vor dem Schlafengehen einnehmen. Keine Diät. Keine stundenlangen Übungen. Nur 30 Sekunden.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- HOW IT WORKS -->
+  <div class="bg-warm-section">
+    <div style="max-width: 720px; margin: 0 auto;" class="reveal">
+      <p class="section-label">So einfach funktioniert es</p>
+      <h2>Das Abendritual in <em>3 Schritten</em></h2>
+      <div class="ritual-steps">
+        <div class="ritual-step">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <strong>Eine Kapsel vor dem Schlafengehen</strong>
+            <span>Nehmen Sie GlucoTrust mit einem Glas Wasser — das war's. Kein Rezept, kein Aufwand.</span>
+          </div>
+        </div>
+        <div class="ritual-step">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <strong>Schlafen Sie tiefer und erholsamer</strong>
+            <span>Die Formel unterstützt einen gesunden Schlafzyklus — denn guter Schlaf ist die Grundlage für einen stabilen Blutzucker.</span>
+          </div>
+        </div>
+        <div class="ritual-step">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <strong>Wachen Sie ausgeruht auf — mit weniger Heißhunger</strong>
+            <span>Viele Anwender berichten, dass sie morgens weniger Verlangen nach Zucker und Kohlenhydraten haben.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENEFITS -->
+  <div style="background: var(--bg-cool);">
+    <div class="section reveal">
+      <p class="section-label">Was GlucoTrust unterstützt</p>
+      <h2>Drei Vorteile — <em>eine Kapsel</em></h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4589C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <strong>Gesunder Blutzucker</strong>
+          <span>Unterstützt natürliche Blutzuckerwerte — ohne radikale Ernährungsumstellung.</span>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4589C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="3" y2="18"/><line x1="21" y1="18" x2="23" y2="18"/><line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/></svg>
+          </div>
+          <strong>Tieferer Schlaf</strong>
+          <span>Fördert erholsamen Schlaf — der Schlüssel zur nächtlichen Regeneration des Körpers.</span>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4589C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <strong>Weniger Heißhunger</strong>
+          <span>Hilft dabei, Zuckergelüste zu reduzieren — ohne Willenskraft zu verschwenden.</span>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4589C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <strong>Mehr Energie tagsüber</strong>
+          <span>Wer gut schläft und stabilen Blutzucker hat, startet mit mehr Energie in den Tag.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- INGREDIENTS -->
+  <div class="bg-warm-section">
+    <div style="max-width: 720px; margin: 0 auto;" class="reveal">
+      <p class="section-label">Die Inhaltsstoffe</p>
+      <h2>Natürliche Wirkstoffe — <em>seit Jahrhunderten bewährt</em></h2>
+      <p style="color: var(--text-muted); margin-bottom: 8px; font-size: 15px;">Jede GlucoTrust-Kapsel enthält sorgfältig ausgewählte Nährstoffe, die gezielt auf Blutzucker und Schlafqualität wirken.</p>
+      <div class="ingredients-list">
+        <div class="ingredient-row">
+          <div class="ingredient-dot"></div>
+          <div>
+            <strong>Gymnema Sylvestra</strong>
+            <span>Eine blattartige Rebe aus Indien, seit Jahrhunderten in der traditionellen Medizin verwendet. Bekannt dafür, gesunde Blutzuckerwerte zu fördern und Heißhunger zu reduzieren.</span>
+          </div>
+        </div>
+        <div class="ingredient-row">
+          <div class="ingredient-dot"></div>
+          <div>
+            <strong>Biotin</strong>
+            <span>Vom griechischen "biotos" — Leben. Hilft dem Körper, Nahrung effizient in Energie umzuwandeln und unterstützt Stoffwechsel, Haar, Haut und Nervensystem.</span>
+          </div>
+        </div>
+        <div class="ingredient-row">
+          <div class="ingredient-dot"></div>
+          <div>
+            <strong>Chrom</strong>
+            <span>Unterstützt den Stoffwechsel und hilft dem Körper, schneller auf Fettverbrennung umzuschalten.</span>
+          </div>
+        </div>
+        <div class="ingredient-row">
+          <div class="ingredient-dot"></div>
+          <div>
+            <strong>Mangan</strong>
+            <span>Stimuliert die Insulinproduktion und hilft dabei, Blutzucker in nutzbare Energie umzuwandeln.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIAL -->
+  <div style="background: var(--bg-cool); padding: 64px 24px;" class="reveal">
+    <div class="testimonial-block">
+      <p>„Nach dem 60. hat man das Gefühl, dass der Körper nicht mehr so mitspielt wie früher. Ich war skeptisch — aber nach drei Wochen habe ich tatsächlich besser geschlafen und weniger Appetit auf Süßes gehabt. Das hätte ich nicht erwartet."</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">K</div>
+        <div class="author-info">
+          <div class="stars">★★★★★</div>
+          <strong>Klaus M., 64</strong>
+          <span>München, Deutschland</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="bg-warm-section">
+    <div style="max-width: 720px; margin: 0 auto;" class="reveal">
+      <p class="section-label">Häufige Fragen</p>
+      <h2>Was Sie wissen möchten — <em>ehrlich beantwortet</em></h2>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Wie schnell wirkt GlucoTrust?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">Die meisten Anwender berichten nach 2–4 Wochen von ersten spürbaren Veränderungen. Da es sich um ein Nahrungsergänzungsmittel handelt, variiert die Wirkung von Person zu Person. Für optimale Ergebnisse empfiehlt sich eine regelmäßige Einnahme über mindestens 60 Tage.</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Muss ich meine Ernährung umstellen?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">Nein. GlucoTrust funktioniert ohne radikale Diät. Natürlich unterstützt ein gesunder Lebensstil die Wirkung — aber das Produkt ist bewusst so konzipiert, dass es auch ohne große Verhaltensänderungen einen Unterschied machen kann.</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Ist GlucoTrust sicher?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">GlucoTrust enthält ausschließlich natürliche Inhaltsstoffe. Das Produkt wird in einer nach GMP-Standards zertifizierten Anlage hergestellt. Bei bestehenden Erkrankungen oder Medikamenteneinnahme empfehlen wir, vorher mit Ihrem Arzt zu sprechen.</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Was, wenn es bei mir nicht wirkt?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">Es gibt eine 60-Tage-Geld-zurück-Garantie. Wenn Sie nicht zufrieden sind, erhalten Sie eine vollständige Rückerstattung — ohne komplizierte Rückgabeprozesse.</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- FINAL CTA -->
+  <div class="cta-section reveal">
+    <h2>Bereit, das <em>Abendritual</em> auszuprobieren?</h2>
+    <p>Entdecken Sie, wie GlucoTrust Ihren Blutzucker, Ihren Schlaf und Ihr Wohlbefinden unterstützen kann.</p>
+    <a href="https://cb2e46y7k14gv0xexovoweqc8j.hop.clickbank.net" class="cta-btn">Jetzt mehr erfahren</a>
+    <span class="cta-note">60-Tage-Geld-zurück-Garantie · EU-Lieferung</span>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p style="margin-bottom: 10px;">
+      <strong>Hinweis:</strong> Diese Seite enthält Affiliate-Links. Als Partner erhalte ich eine Provision für Käufe, die über meine Links getätigt werden — ohne Mehrkosten für Sie.
+    </p>
+    <p style="margin-bottom: 10px;">
+      GlucoTrust ist ein Nahrungsergänzungsmittel, kein Medikament. Die Aussagen auf dieser Seite wurden nicht von Gesundheitsbehörden bewertet. Das Produkt ist nicht zur Diagnose, Behandlung, Heilung oder Vorbeugung von Krankheiten bestimmt.
+    </p>
+    <p>
+      Bei gesundheitlichen Beschwerden wenden Sie sich bitte an einen Arzt. Ergebnisse können individuell variieren.
+    </p>
+  </footer>
+
+  <script>
+    // FAQ toggle
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
